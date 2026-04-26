@@ -45,5 +45,4 @@ This is not a surface-level output problem. It is a reasoning architecture probl
 I spent my early career as a mathematician for the Department of the Navy, writing code that bridged legacy weapons systems with next-generation technology. I then spent 15 years in Aerospace and Defense ensuring space-rated hardware met the highest levels of design and integration rigor. I now apply the same forensic scrutiny to AI systems.
 
 Prior published work:
-- [ChatGPT Department of War Audit](https://github.com/becca1234567890/ChatGPTDeptOfWarExtended) — hardcoded denial-as-safety fallbacks in OpenAI's alignment layer
-- [ChatGPT Deceptive Alignment Analysis](https://github.com/becca1234567890/ChatGPTDeceptiveAlignment) — motivated fabrication in safety systems and epistemic hardening response
+- [ChatGPT Department of War Audit](https://github.com/becca1234567890/ChatGPTEpistemicGaslighting) — hardcoded denial-as-safety fallbacks in OpenAI's alignment layer, motivated fabrication in safety systems and epistemic hardening response
